@@ -1,0 +1,18 @@
+aws:
+  accessKey: <AWS_ACCESS_KEY>
+  secretKey: <AWS_SECRET_KEY>
+  region: us-east-1
+  s3:
+    bucket: <YOUR_BUCKET_NAME>
+  dynamodb:
+    table: <YOUR_DYNAMODB_TABLE>
+  sns:
+    topicArn: <YOUR_SNS_TOPIC_ARN>
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+server:
+  port: 8080
